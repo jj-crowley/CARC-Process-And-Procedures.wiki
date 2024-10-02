@@ -4,7 +4,7 @@ All new CARC users are validated against the UNM directory to ensure that they a
 
 Introduction
 
-The Center for Advanced Research Computing provides the High Performance Computing (HPC) resources for Principal Investigators and researchers in UNM and beyond. This section details how to get an account created to get access to the system.
+The Center for Advanced Research Computing provides the High Performance Computing (HPC) resources for Principal Investigators and researchers in UNM and beyond. This section details how to get an account created to get access to the CARC systems. It is important to note here that CARC user accounts are separate from the standard UNM accounts which are used to access the various services on the UNM website and UNM email. There is a link however. A valid current UNM email address must be used as part of the CARC account creation.
 
 User Account Creation
 
@@ -13,7 +13,7 @@ In order to get access to use the HPC resources at CARC, a user account must fir
 1. Go to mokey.alliance.unm.edu
 <img width="694" alt="Screenshot 2024-09-30 at 11 05 00 AM" src="https://github.com/user-attachments/assets/a9f2c318-4069-489a-b0ac-0f928f549f0e">
 
-2. Fill out the webform with your CARC username, password and email address. The username will be checked so that it does not conflict with any existing users on the CARC HPC system. The new user's email address should be a valid UNM email address. i.e. joeblogs@unm.edu or joeblogs@hsc.unm.edu etc. A non-UNM email address will be verified with a UNM Principal Investigator to ensure that the researcher should be allowed access to their project's allocation of HPC resources in CARC.
+2. Fill out the webform with your CARC username, password and email address. The username will be checked so that it does not conflict with any existing users on the CARC HPC system. The new user's email address should be a valid UNM email address. i.e. joeblogs@unm.edu or joeblogs@hsc.unm.edu etc. A non-UNM email address will be verified with a UNM Principal Investigator to ensure that the researcher should be allowed access to their project's allocation of HPC resources in CARC. They are then added to the mokey platform manually by an administrator at CARC.
 
 3. Passwords should conform to existing NIST guidelines of being at least 8 characters long. NIST recommends less complex but longer length passwords.
 
