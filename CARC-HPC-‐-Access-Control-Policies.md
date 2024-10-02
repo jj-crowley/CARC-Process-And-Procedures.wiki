@@ -6,7 +6,7 @@ Introduction
 
 The Center for Advanced Research Computing provides the High Performance Computing (HPC) resources for Principal Investigators and researchers in UNM and beyond. This section details how to get an account created to get access to the CARC systems. It is important to note here that CARC user accounts are separate from the standard UNM accounts which are used to access the various services on the UNM website and UNM email. There is a link however. A valid current UNM email address must be used as part of the CARC account creation.
 
-User Account Creation
+(A) User Account Creation
 
 In order to get access to use the HPC resources at CARC, a user account must first be created by visiting the website mokey.alliance.unm.edu 
 
@@ -27,16 +27,17 @@ In order to get access to use the HPC resources at CARC, a user account must fir
 The are cases where there will be collaborations between researchers who are not associated with UNM but are collaborating on a project with a UNM PI or researcher. In this case the PI provides information and validation that the non-UNM CARC user should be allowed to access the CARC HPC resources on their behalf.
 *****
 
-2. Processes acting on behalf of authorized users are identified
+(B) Processes acting on behalf of authorized users are identified
 ???
 
-3. Devices (and other systems) authorized to connect to the system are identified
+(C) Devices (and other systems) authorized to connect to the system are identified
 
 
-4. System access is limited to authorized users
+(D) System access is limited to authorized users
 See above for point 1....also we have blacklisted certain IP ranges from ITAR countries that regularly try to hack into systems.
 
-5. System access is limited to processes acting on behalf of authorized users
+(E) System access is limited to processes acting on behalf of authorized users
 Yes...unless we start using some cloud compute services in the future, wise we are siloed platform and process wise...
 
-6. System access is limited to authorized devices (including other systems)...
+(F) System access is limited to authorized devices (including other systems)...
+A
