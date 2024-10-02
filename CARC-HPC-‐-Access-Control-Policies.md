@@ -13,7 +13,7 @@ In order to get access to use the HPC resources at CARC, a user account must fir
 1. Go to mokey.alliance.unm.edu
 <img width="694" alt="Screenshot 2024-09-30 at 11 05 00 AM" src="https://github.com/user-attachments/assets/a9f2c318-4069-489a-b0ac-0f928f549f0e">
 
-2. Fill out the webform with your CARC username, password and email address. The username will be checked so that it does not conflict with any existing users on the CARC HPC system. The new user's email address should be a valid UNM email address. i.e. joeblogs@unm.edu or joeblogs@hsc.unm.edu etc. A non-UNM email address will be verified with a UNM Principal Investigator to ensure that the researcher should be allowed access to their project's allocation of HPC resources in CARC. They are then added to the mokey platform manually by an administrator at CARC.
+2. Fill out the webform with your CARC username, password and email address. The username will be checked so that it does not conflict with any existing users on the CARC HPC system. The new user's email address should be a valid UNM email address. i.e. joeblogs@unm.edu or joeblogs@hsc.unm.edu etc. A non-UNM email address will be verified with a UNM Principal Investigator to ensure that the researcher should be allowed access to their project's allocation of HPC resources in CARC. They are then added as a new user to the mokey platform manually by an administrator at CARC.
 
 3. Passwords should conform to existing NIST guidelines of being at least 8 characters long. NIST recommends less complex but longer length passwords.
 
@@ -23,19 +23,20 @@ In order to get access to use the HPC resources at CARC, a user account must fir
 
 6. If a user is just having issues with logging into the system or just needs to reset their password they can go back to mokey.alliance.unm.edu and reset their password there.
 
-
+****
 The are cases where there will be collaborations between researchers who are not associated with UNM but are collaborating on a project with a UNM PI or researcher. In this case the PI provides information and validation that the non-UNM CARC user should be allowed to access the CARC HPC resources on their behalf.
+*****
 
 2. Processes acting on behalf of authorized users are identified
-
+???
 
 3. Devices (and other systems) authorized to connect to the system are identified
 
 
 4. System access is limited to authorized users
-
+See above for point 1....also we have blacklisted certain IP ranges from ITAR countries that regularly try to hack into systems.
 
 5. System access is limited to processes acting on behalf of authorized users
-
+Yes...unless we start using some cloud compute services in the future, wise we are siloed platform and process wise...
 
 6. System access is limited to authorized devices (including other systems)...
